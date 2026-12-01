@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: "Roboto", sans-serif;
+}
+
+/* menubar */
+.menubar {
+    background-color: #eeeeee;
+    margin-bottom: 0px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menubar h1 {
+    font-size: 1rem;
+}
+.menubar div {
+    display: flex;
+    align-items: center;
+}
+.menubar nav {
+    margin-right: 30px;
+}
+.menubar ul {
+    display:flex;
+    gap:20px;
+}
+.menubar li {
+    list-style: none;
+}
+
+/* header */
+header {
+    height: 600px;
+    background-color: #dddddd;
+    display: grid;
+    grid-template-columns: 1220fr 580fr;
+}
+.world-news {
+    background-image: url("../img/worldnews.png");
+    background-size: cover;
+}
+
+/* trending */
+.trending {
+    background-color: #cccccc;
+    margin: 0px auto;
+    max-width: 1170px;
+}
+.trending .wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.trending .trending-child {
+}
+
+/* happening-now */
+.happening-now {
+    background-color: #bbbbbb;
+    margin: 0px auto;
+    max-width: 1170px;
+}
+.hn-container {
+    display: grid;
+    padding-left: 10px;
+    grid-template-columns: 1fr 370px;
+}
+
+/* footer */
+footer {
+    background-color: #aaaaaa;
+    height: 150px;
+}
